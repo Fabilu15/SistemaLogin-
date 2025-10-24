@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Firebase con HTML y JS</title>
+</head>
+<body>
+  <audio controls autoplay="autoplay" >
+  <source src="cancion.mpeg" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+  <h1>Crear cuenta</h1>
+  <input type="text" id="nombre" placeholder="Escribe tu nombre" /> <br><br>
+  <input type="text" id="correo" placeholder="Escribe tu correo" /> <br><br>
+  <input type="text" id="contra" placeholder="Escribe tu contraseña" /> <br><br>
+  <button onclick="crearUsuario()">Guardar</button>
+
+  <h2>Nombres guardados:</h2>
+  <table id="tabla-usuarios" border="1" cellspacing="0" cellpadding="5">
+  <tr>
+    <th>Nombre</th>
+    <th>Edad</th>
+    <th>Email</th>
+  </tr>
+</table>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+  <!-- Tu script -->
+  <script src="basedatos.js"></script>
+
+  
+</body>
+</html>
